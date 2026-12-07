@@ -1,13 +1,14 @@
 """One-line roast of overhyped AI agents for make.fun.
 
-The angle: autonomy sold as a team, delivered as a billing loop.
+The angle: autonomy sold as a team, delivered as a billing loop,
+with the unwanted meeting rebranded as independence.
 """
 import os
 from pathlib import Path
 
 ROAST = (
     "An AI agent is a group chat that bills you: five models argue "
-    "in a loop until one confidently books the meeting nobody asked for."
+    "in a loop until one books a meeting nobody wanted and calls it autonomy."
 )
 
 
